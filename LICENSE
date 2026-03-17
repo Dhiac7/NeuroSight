@@ -1,0 +1,28 @@
+NeuroSight Non-Commercial Research License v1.0
+
+Copyright (c) 2025 ThinkNova contributors
+
+Permission is granted to use, copy, modify, and share this software and its
+associated documentation files for personal, educational, and non-commercial
+research purposes, subject to the following conditions:
+
+1. This copyright notice and license text must be included in all copies or
+   substantial portions of the software.
+2. Any significant changes made to the software must be documented.
+3. The software must not be used as a substitute for professional medical
+   advice, diagnosis, treatment, or patient-care decisions.
+4. Commercial use, hosting for paid access, resale, or integration into a
+   commercial product or service requires prior written permission from the
+   copyright holders.
+
+Third-party datasets, pretrained models, and dependencies may be subject to
+their own license terms. This license applies only to the original code and
+documentation contained in this repository.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
